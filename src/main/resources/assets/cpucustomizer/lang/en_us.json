@@ -1,0 +1,15 @@
+{
+  "cpucustomizer.desc": "CPU settings in the Sodium options.",
+  "cpucustomizer.page": "CPU",
+  "cpucustomizer.default": "Default",
+  "cpucustomizer.all": "All",
+  "cpucustomizer.workers": "C2ME workers (CPU: %s threads)",
+  "cpucustomizer.workers.tooltip": "Threads for loading and generating chunks. Your CPU reports %s threads. Applies after a restart.",
+  "cpucustomizer.workers.value": "%s of %s",
+  "cpucustomizer.core": "⚠ Main thread core (experimental)",
+  "cpucustomizer.core.tooltip": "WARNING: Experimental, may cause instability and stutter. Windows only. Binds the render thread to one core.",
+  "cpucustomizer.core.value": "Core %s",
+  "cpucustomizer.priorities": "⚠ Thread priorities (experimental)",
+  "cpucustomizer.priorities.tooltip": "WARNING: Experimental, may cause instability and stutter. Prefers the render and server threads.",
+  "modmenu.descriptionTranslation.cpucustomizer": "CPU settings in the Sodium options."
+}

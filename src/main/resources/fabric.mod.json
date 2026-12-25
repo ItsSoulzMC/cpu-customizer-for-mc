@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "cpucustomizer",
+  "version": "1.0.0-beta",
+  "name": "CPU-Customizer",
+  "description": "CPU settings in the Sodium options.",
+  "authors": [
+    "SoulzMC"
+  ],
+  "icon": "assets/cpucustomizer/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.soulzmc.cpucustomizer.CpuCustomizer"
+    ],
+    "sodium:config_api_user": [
+      "de.soulzmc.cpucustomizer.SodiumPage"
+    ]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "sodium": "*",
+    "fabric-resource-loader-v1": "*"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "cpucustomizer.desc": "Ajustes de CPU en las opciones de Sodium.",
+  "cpucustomizer.page": "CPU",
+  "cpucustomizer.default": "Predeterminado",
+  "cpucustomizer.all": "Todos",
+  "cpucustomizer.workers": "Hilos de C2ME (CPU: %s hilos)",
+  "cpucustomizer.workers.tooltip": "Hilos para cargar y generar chunks. Tu CPU indica %s hilos. Se aplica al reiniciar.",
+  "cpucustomizer.workers.value": "%s de %s",
+  "cpucustomizer.core": "⚠ Núcleo del hilo principal (experimental)",
+  "cpucustomizer.core.tooltip": "AVISO: experimental, puede causar inestabilidad y tirones. Solo Windows. Fija el hilo de renderizado a un núcleo.",
+  "cpucustomizer.core.value": "Núcleo %s",
+  "cpucustomizer.priorities": "⚠ Prioridades de hilos (experimental)",
+  "cpucustomizer.priorities.tooltip": "AVISO: experimental, puede causar inestabilidad y tirones. Da preferencia a los hilos de renderizado y servidor.",
+  "modmenu.descriptionTranslation.cpucustomizer": "Ajustes de CPU en las opciones de Sodium."
+}

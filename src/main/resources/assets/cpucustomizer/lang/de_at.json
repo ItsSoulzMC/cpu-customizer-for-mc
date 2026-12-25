@@ -1,0 +1,15 @@
+{
+  "cpucustomizer.desc": "CPU-Einstellungen in den Sodium-Optionen.",
+  "cpucustomizer.page": "CPU",
+  "cpucustomizer.default": "Standard",
+  "cpucustomizer.all": "Alle",
+  "cpucustomizer.workers": "C2ME-Worker (CPU: %s Threads)",
+  "cpucustomizer.workers.tooltip": "Threads zum Laden und Erzeugen von Chunks. Deine CPU meldet %s Threads. Gilt nach einem Neustart.",
+  "cpucustomizer.workers.value": "%s von %s",
+  "cpucustomizer.core": "⚠ Kern des Haupt-Threads (experimentell)",
+  "cpucustomizer.core.tooltip": "WARNUNG: Experimentell, kann zu Instabilität und Rucklern führen. Nur Windows. Bindet den Render-Thread an einen Kern.",
+  "cpucustomizer.core.value": "Kern %s",
+  "cpucustomizer.priorities": "⚠ Thread-Prioritäten (experimentell)",
+  "cpucustomizer.priorities.tooltip": "WARNUNG: Experimentell, kann zu Instabilität und Rucklern führen. Bevorzugt Render- und Server-Thread.",
+  "modmenu.descriptionTranslation.cpucustomizer": "CPU-Einstellungen in den Sodium-Optionen."
+}
